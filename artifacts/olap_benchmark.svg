@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="876" viewBox="0 0 1120 876" role="img" aria-label="vecql NYC Taxi OLAP Benchmark Results">
+  <defs>
+    <style>
+      .title { font: 700 21px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #475569; }
+      .kpi-label { font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #64748b; letter-spacing: 0.04em; }
+      .kpi-val { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .kpi-val-ok { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #059669; }
+      .kpi-val-warn { font: 700 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #d97706; }
+      .kpi-sub { font: 400 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #64748b; }
+      .legend { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #334155; }
+      .q-id { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #0f172a; }
+      .q-name { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #475569; }
+      .badge-text { font: 600 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .axis { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #64748b; }
+      .val-label { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #334155; }
+      .val-primary { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #1d4ed8; }
+      .footer { font: 400 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #64748b; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1118" height="874" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1118" height="5" rx="2" fill="#2563eb"/>
+  <text x="32" y="38" class="title">vecql OLAP Benchmark — NYC Yellow Taxi (2.96M Trips)</text>
+  <text x="32" y="60" class="subtitle">Median query latency (ms, log scale) · lower is better · 4 threads · 3x repeats · 46 sorted .vql row groups</text>
+  <rect x="32.0" y="76" width="253.5" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="46.0" y="96" class="kpi-label">DATASET</text>
+  <text x="46.0" y="120" class="kpi-val">2.96M trips</text>
+  <text x="46.0" y="138" class="kpi-sub">47.6 MB .parquet → 58.5 MB .vql</text>
+  <rect x="299.5" y="76" width="253.5" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="313.5" y="96" class="kpi-label">DUCKDB ORACLE</text>
+  <text x="313.5" y="120" class="kpi-val-ok">7/7 Exact</text>
+  <text x="313.5" y="138" class="kpi-sub">100% row-level verification</text>
+  <rect x="567.0" y="76" width="253.5" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="581.0" y="96" class="kpi-label">ZONE-MAP PRUNING</text>
+  <text x="581.0" y="120" class="kpi-val">93.5% skipped</text>
+  <text x="581.0" y="138" class="kpi-sub">Max row groups skipped on selective queries</text>
+  <rect x="834.5" y="76" width="253.5" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="848.5" y="96" class="kpi-label">GEO-MEAN SPEEDUP</text>
+  <text x="848.5" y="120" class="kpi-val">2.3x vs SQLite</text>
+  <text x="848.5" y="138" class="kpi-sub">3.7x geo-mean vs unopt vecql</text>
+  <rect x="280.0" y="166" width="12" height="12" rx="3" fill="#2563eb"/>
+  <text x="298.0" y="176" class="legend">vecql (opt 4T)</text>
+  <rect x="414.4" y="166" width="12" height="12" rx="3" fill="#93c5fd"/>
+  <text x="432.4" y="176" class="legend">vecql (unopt 1T)</text>
+  <rect x="564.0" y="166" width="12" height="12" rx="3" fill="#f97316"/>
+  <text x="582.0" y="176" class="legend">SQLite3</text>
+  <rect x="645.2" y="166" width="12" height="12" rx="3" fill="#10b981"/>
+  <text x="663.2" y="176" class="legend">DuckDB</text>
+  <line x1="280.0" y1="206" x2="280.0" y2="816" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="280.0" y="832" text-anchor="middle" class="axis">1 ms</text>
+  <line x1="455.0" y1="206" x2="455.0" y2="816" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="455.0" y="832" text-anchor="middle" class="axis">10 ms</text>
+  <line x1="630.0" y1="206" x2="630.0" y2="816" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="630.0" y="832" text-anchor="middle" class="axis">100 ms</text>
+  <line x1="805.0" y1="206" x2="805.0" y2="816" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="805.0" y="832" text-anchor="middle" class="axis">1,000 ms</text>
+  <line x1="980.0" y1="206" x2="980.0" y2="816" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="980.0" y="832" text-anchor="middle" class="axis">10,000 ms</text>
+  <line x1="280" y1="206" x2="280" y2="816" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="40" y="227" class="q-id">Q1</text>
+  <text x="74" y="227" class="q-name">JFK Zone-Map Scan</text>
+  <rect x="40" y="238" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="250" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="114" y="238" width="74" height="17" rx="8.5" fill="#dbeafe"/>
+  <text x="122" y="250" class="badge-text" fill="#1d4ed8">93% pruned</text>
+  <rect x="280" y="212" width="160.2" height="14" rx="3" fill="#2563eb"/>
+  <text x="446.2" y="223" class="val-primary">8.2 ms (7.9x vs SQLite)</text>
+  <rect x="280" y="230" width="408.9" height="14" rx="3" fill="#93c5fd"/>
+  <text x="694.9" y="241" class="val-label">217 ms</text>
+  <rect x="280" y="248" width="317.4" height="14" rx="3" fill="#f97316"/>
+  <text x="603.4" y="259" class="val-label">65 ms</text>
+  <rect x="280" y="266" width="77.3" height="14" rx="3" fill="#10b981"/>
+  <text x="363.3" y="277" class="val-label">2.8 ms</text>
+  <rect x="32" y="291" width="1056" height="84" rx="6" fill="#f8fafc"/>
+  <text x="40" y="313" class="q-id">Q2</text>
+  <text x="74" y="313" class="q-name">Multi-Key GroupBy + Having</text>
+  <rect x="40" y="324" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="336" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="280" y="298" width="398.6" height="14" rx="3" fill="#2563eb"/>
+  <text x="684.6" y="309" class="val-primary">189 ms (4.1x vs SQLite)</text>
+  <rect x="280" y="316" width="452.6" height="14" rx="3" fill="#93c5fd"/>
+  <text x="738.6" y="327" class="val-label">386 ms</text>
+  <rect x="280" y="334" width="505.2" height="14" rx="3" fill="#f97316"/>
+  <text x="791.2" y="345" class="val-label">771 ms</text>
+  <rect x="280" y="352" width="143.0" height="14" rx="3" fill="#10b981"/>
+  <text x="429.0" y="363" class="val-label">6.6 ms</text>
+  <text x="40" y="399" class="q-id">Q3</text>
+  <text x="74" y="399" class="q-name">Star-Schema Hash Join</text>
+  <rect x="40" y="410" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="422" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="280" y="384" width="458.5" height="14" rx="3" fill="#2563eb"/>
+  <text x="744.5" y="395" class="val-primary">417 ms (1.8x vs SQLite)</text>
+  <rect x="280" y="402" width="499.6" height="14" rx="3" fill="#93c5fd"/>
+  <text x="785.6" y="413" class="val-label">716 ms</text>
+  <rect x="280" y="420" width="503.4" height="14" rx="3" fill="#f97316"/>
+  <text x="789.4" y="431" class="val-label">753 ms</text>
+  <rect x="280" y="438" width="135.3" height="14" rx="3" fill="#10b981"/>
+  <text x="421.3" y="449" class="val-label">5.9 ms</text>
+  <rect x="32" y="463" width="1056" height="84" rx="6" fill="#f8fafc"/>
+  <text x="40" y="485" class="q-id">Q4</text>
+  <text x="74" y="485" class="q-name">Top-N Fares Fusion</text>
+  <rect x="40" y="496" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="508" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="280" y="470" width="434.6" height="14" rx="3" fill="#2563eb"/>
+  <text x="720.6" y="481" class="val-primary">304 ms</text>
+  <rect x="280" y="488" width="532.6" height="14" rx="3" fill="#93c5fd"/>
+  <text x="818.6" y="499" class="val-label">1,105 ms</text>
+  <rect x="280" y="506" width="377.9" height="14" rx="3" fill="#f97316"/>
+  <text x="663.9" y="517" class="val-label">144 ms</text>
+  <rect x="280" y="524" width="130.0" height="14" rx="3" fill="#10b981"/>
+  <text x="416.0" y="535" class="val-label">5.5 ms</text>
+  <text x="40" y="571" class="q-id">Q5</text>
+  <text x="74" y="571" class="q-name">CASE Buckets + Distinct</text>
+  <rect x="40" y="582" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="594" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="280" y="556" width="488.2" height="14" rx="3" fill="#2563eb"/>
+  <text x="774.2" y="567" class="val-primary">616 ms (1.2x vs SQLite)</text>
+  <rect x="280" y="574" width="503.1" height="14" rx="3" fill="#93c5fd"/>
+  <text x="789.1" y="585" class="val-label">750 ms</text>
+  <rect x="280" y="592" width="503.8" height="14" rx="3" fill="#f97316"/>
+  <text x="789.8" y="603" class="val-label">757 ms</text>
+  <rect x="280" y="610" width="204.6" height="14" rx="3" fill="#10b981"/>
+  <text x="490.6" y="621" class="val-label">15 ms</text>
+  <rect x="32" y="635" width="1056" height="84" rx="6" fill="#f8fafc"/>
+  <text x="40" y="657" class="q-id">Q6</text>
+  <text x="74" y="657" class="q-name">Window Top Zones / Borough</text>
+  <rect x="40" y="668" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="680" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="280" y="642" width="496.7" height="14" rx="3" fill="#2563eb"/>
+  <text x="782.7" y="653" class="val-primary">689 ms (2.8x vs SQLite)</text>
+  <rect x="280" y="660" width="524.6" height="14" rx="3" fill="#93c5fd"/>
+  <text x="810.6" y="671" class="val-label">995 ms</text>
+  <rect x="280" y="678" width="574.2" height="14" rx="3" fill="#f97316"/>
+  <text x="860.2" y="689" class="val-label">1,911 ms</text>
+  <rect x="280" y="696" width="193.1" height="14" rx="3" fill="#10b981"/>
+  <text x="479.1" y="707" class="val-label">13 ms</text>
+  <text x="40" y="743" class="q-id">Q7</text>
+  <text x="74" y="743" class="q-name">Range Zone-Map + Join</text>
+  <rect x="40" y="754" width="68" height="17" rx="8.5" fill="#dcfce7"/>
+  <text x="48" y="766" class="badge-text" fill="#166534">✓ DuckDB</text>
+  <rect x="114" y="754" width="74" height="17" rx="8.5" fill="#dbeafe"/>
+  <text x="122" y="766" class="badge-text" fill="#1d4ed8">87% pruned</text>
+  <rect x="280" y="728" width="230.2" height="14" rx="3" fill="#2563eb"/>
+  <text x="516.2" y="739" class="val-primary">21 ms (3.4x vs SQLite)</text>
+  <rect x="280" y="746" width="445.9" height="14" rx="3" fill="#93c5fd"/>
+  <text x="731.9" y="757" class="val-label">353 ms</text>
+  <rect x="280" y="764" width="323.0" height="14" rx="3" fill="#f97316"/>
+  <text x="609.0" y="775" class="val-label">70 ms</text>
+  <rect x="280" y="782" width="81.6" height="14" rx="3" fill="#10b981"/>
+  <text x="367.6" y="793" class="val-label">2.9 ms</text>
+  <text x="32" y="860" class="footer">vecql · Vectorized columnar OLAP engine · Zone-map pruning + morsel parallelism</text>
+  <text x="1088" y="860" text-anchor="end" class="footer">Python 3.12.13 · macOS-26.6.2-arm64-arm-64bit</text>
+</svg>
